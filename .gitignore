@@ -1,0 +1,32 @@
+# Build output
+/build*/
+/.qtcreator/
+*.user
+*.user.*
+
+# Qt/CMake generated files
+*.autosave
+*.moc
+*.o
+*.obj
+*.a
+*.so
+*.so.*
+*.dll
+*.exe
+*.app
+Makefile*
+cmake_install.cmake
+CMakeCache.txt
+CMakeFiles/
+/.qmake.cache
+/.qmake.stash
+**/.qmlls.ini
+
+# OS/editor noise
+.DS_Store
+._*
+Thumbs.db
+*~
+*.swp
+
